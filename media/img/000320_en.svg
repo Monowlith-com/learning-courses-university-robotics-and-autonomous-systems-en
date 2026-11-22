@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Unilateral contact and friction</title>
+<desc id="description">The friction cone bounds tangential force. An open gap transmits no normal force.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="55" text-anchor="start" fill="#192634" font-size="34" font-weight="650">Unilateral contact and friction</text>
+<text x="44" y="93" text-anchor="start" fill="#192634" font-size="20" font-weight="400">Normal force and tangential force in a planar teaching model</text>
+<polyline points="44.00,120.00 916.00,120.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="482.00,152.00 482.00,552.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="244" y="181" text-anchor="middle" fill="#192634" font-size="26" font-weight="650">Sticking friction cone</text>
+<text x="714" y="181" text-anchor="middle" fill="#192634" font-size="26" font-weight="650">Contact modes</text>
+<polygon points="244,434 165,236 323,236" fill="#eef3f5"/>
+<polyline points="244.00,434.00 165.00,236.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<polyline points="244.00,434.00 323.00,236.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<polyline points="77.00,434.00 413.00,434.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="402.59,439.96 413.00,434.00 402.59,428.04" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244.00,434.00 244.00,221.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="249.96,231.41 244.00,221.00 238.04,231.41" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="252" y="224" text-anchor="start" fill="#192634" font-size="23" font-weight="400">Fₙ</text>
+<text x="416" y="441" text-anchor="start" fill="#192634" font-size="23" font-weight="400">Fₜ</text>
+<polyline points="244.00,434.00 200.00,267.00" fill="none" stroke="#20567c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="208.42,275.55 200.00,267.00 196.89,278.59" fill="none" stroke="#20567c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="268" text-anchor="start" fill="#20567c" font-size="24" font-weight="650">F</text>
+<text x="244" y="512" text-anchor="middle" fill="#192634" font-size="23" font-weight="650">|Fₜ| ≤ μₛ Fₙ</text>
+<text x="244" y="550" text-anchor="middle" fill="#192634" font-size="19" font-weight="400">Shown for μₛ = 0.40</text>
+<polyline points="526.00,271.00 676.00,271.00" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="555" y="197" width="94" height="42" rx="2" fill="#eef3f5" stroke="#192634" stroke-width="2"/>
+<polyline points="602.00,239.00 602.00,271.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="615" y="262" text-anchor="start" fill="#192634" font-size="20" font-weight="400">φ</text>
+<text x="696" y="244" text-anchor="start" fill="#192634" font-size="23" font-weight="650">Open gap</text>
+<text x="696" y="271" text-anchor="start" fill="#192634" font-size="20" font-weight="400">φ &gt; 0, Fₙ = 0</text>
+<polyline points="526.00,373.00 676.00,373.00" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="555" y="331" width="94" height="42" rx="2" fill="#eef3f5" stroke="#192634" stroke-width="2"/>
+<polyline points="602.00,369.00 602.00,312.00" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="607.96,322.41 602.00,312.00 596.04,322.41" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="696" y="346" text-anchor="start" fill="#192634" font-size="23" font-weight="650">Sticking</text>
+<text x="696" y="373" text-anchor="start" fill="#192634" font-size="20" font-weight="400">vₜ = 0</text>
+<polyline points="526.00,488.00 676.00,488.00" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="555" y="446" width="94" height="42" rx="2" fill="#eef3f5" stroke="#192634" stroke-width="2"/>
+<polyline points="601.00,434.00 658.00,434.00" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="647.59,439.96 658.00,434.00 647.59,428.04" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="596.00,476.00 548.00,476.00" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="558.41,470.04 548.00,476.00 558.41,481.96" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="696" y="461" text-anchor="start" fill="#192634" font-size="23" font-weight="650">Sliding right</text>
+<text x="696" y="488" text-anchor="start" fill="#192634" font-size="20" font-weight="400">vₜ &gt; 0, Fₜ &lt; 0</text>
+</g>
+</svg>

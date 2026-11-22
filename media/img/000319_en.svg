@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Two calculations in robot dynamics</title>
+<desc id="description">Inverse dynamics maps acceleration to torque. Forward dynamics reverses that mapping.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="55" text-anchor="start" fill="#192634" font-size="34" font-weight="650">Two calculations in robot dynamics</text>
+<text x="44" y="93" text-anchor="start" fill="#192634" font-size="20" font-weight="400">Position and velocity are given in both calculations</text>
+<polyline points="44.00,120.00 916.00,120.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="164" y="148" width="632" height="62" rx="6" fill="#eef3f5" stroke="#192634" stroke-width="2"/>
+<text x="480" y="188" text-anchor="middle" fill="#192634" font-size="25" font-weight="650">Shared: state (q, q̇) and model</text>
+<polyline points="480.00,210.00 480.00,229.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="238.00,229.00 722.00,229.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="238.00,229.00 238.00,257.00" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="232.04,246.59 238.00,257.00 243.96,246.59" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="722.00,229.00 722.00,257.00" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="716.04,246.59 722.00,257.00 727.96,246.59" fill="none" stroke="#5c6e7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="480.00,251.00 480.00,554.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="293" text-anchor="middle" fill="#20567c" font-size="28" font-weight="650">Inverse dynamics</text>
+<rect x="46" y="319" width="384" height="72" rx="6" fill="#fff" stroke="#20567c" stroke-width="2"/>
+<text x="238" y="348" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">Desired acceleration</text>
+<text x="238" y="376" text-anchor="middle" fill="#20567c" font-size="23" font-weight="650">q̈</text>
+<polyline points="238.00,400.00 238.00,448.00" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="232.04,437.59 238.00,448.00 243.96,437.59" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="458" width="384" height="72" rx="6" fill="#eef3f5" stroke="#20567c" stroke-width="2"/>
+<text x="238" y="487" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">Required torque</text>
+<text x="238" y="515" text-anchor="middle" fill="#20567c" font-size="23" font-weight="650">τ</text>
+<text x="722" y="293" text-anchor="middle" fill="#903b2d" font-size="28" font-weight="650">Forward dynamics</text>
+<rect x="530" y="319" width="384" height="72" rx="6" fill="#fff" stroke="#903b2d" stroke-width="2"/>
+<text x="722" y="348" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">Applied torque</text>
+<text x="722" y="376" text-anchor="middle" fill="#903b2d" font-size="23" font-weight="650">τ</text>
+<polyline points="722.00,400.00 722.00,448.00" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="716.04,437.59 722.00,448.00 727.96,437.59" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="530" y="458" width="384" height="72" rx="6" fill="#eef3f5" stroke="#903b2d" stroke-width="2"/>
+<text x="722" y="487" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">Model acceleration</text>
+<text x="722" y="515" text-anchor="middle" fill="#903b2d" font-size="23" font-weight="650">q̈</text>
+</g>
+</svg>

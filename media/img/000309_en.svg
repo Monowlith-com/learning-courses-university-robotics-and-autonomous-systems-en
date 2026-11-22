@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Representing spatial orientation</title>
+<desc id="desc">Rotation about z, angle ambiguity and the sign pair of a unit quaternion.</desc>
+<defs>
+<marker id="ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#182332"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#183d75"/></marker>
+<marker id="teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#116050"/></marker>
+<marker id="muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#46566b"/></marker>
+</defs>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="57" font-size="32" font-weight="700" fill="#182332" text-anchor="start">Representing spatial orientation</text>
+<path d="M44 82 H916" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<text x="47" y="126" font-size="25" font-weight="700" fill="#182332" text-anchor="start">Quarter turn about z</text>
+<path d="M169 355 L365 355 L270 210 L74 210 Z" fill="none" stroke="#d4dde8" stroke-width="1.5" stroke-dasharray="6 7"/>
+<path d="M160 350 H357" fill="none" stroke="#182332" stroke-width="4" marker-end="url(#ink)"/>
+<path d="M160 350 L77 217" fill="none" stroke="#183d75" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M160 350 V160" fill="none" stroke="#182332" stroke-width="4" marker-end="url(#ink)"/>
+<path d="M264 350 Q252 306 210 285 Q151 261 123 291" fill="none" stroke="#116050" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#teal)"/>
+<circle cx="160" cy="350" r="5" fill="#182332"/>
+<text x="366" y="360" font-size="23" font-weight="700" fill="#182332" text-anchor="start">eₓ</text>
+<text x="53" y="208" font-size="23" font-weight="700" fill="#183d75" text-anchor="start">eᵧ</text>
+<text x="174" y="172" font-size="23" font-weight="700" fill="#182332" text-anchor="start">e_z</text>
+<text x="235" y="279" font-size="24" font-weight="700" fill="#116050" text-anchor="start">+90°</text>
+<text x="49" y="437" font-size="21" font-weight="400" fill="#46566b" text-anchor="start">The z-axis remains fixed.</text>
+<rect x="435" y="113" width="480" height="193" rx="9" fill="#fff" stroke="#b8c2ce" stroke-width="2"/>
+<text x="460" y="152" font-size="21" font-weight="700" fill="#182332" text-anchor="start">Euler angles in the Z-Y-X convention</text>
+<text x="460" y="191" font-size="22" font-weight="400" fill="#182332" text-anchor="start">(φ, θ, ψ) = (10°, 90°, 30°)</text>
+<text x="460" y="226" font-size="22" font-weight="400" fill="#182332" text-anchor="start">(φ, θ, ψ) = (0°, 90°, 20°)</text>
+<text x="460" y="267" font-size="21" font-weight="600" fill="#116050" text-anchor="start">Same matrix since ψ − φ = 20°.</text>
+<rect x="435" y="329" width="480" height="190" rx="9" fill="#fff" stroke="#b8c2ce" stroke-width="2"/>
+<text x="460" y="371" font-size="21" font-weight="700" fill="#182332" text-anchor="start">Unit quaternion for the z rotation</text>
+<text x="460" y="414" font-size="23" font-weight="400" fill="#182332" text-anchor="start">q = (√2/2, 0, 0, √2/2)</text>
+<text x="460" y="449" font-size="23" font-weight="400" fill="#182332" text-anchor="start">−q = (−√2/2, 0, 0, −√2/2)</text>
+<text x="460" y="490" font-size="21" font-weight="600" fill="#116050" text-anchor="start">Both rotate eₓ to eᵧ.</text>
+<text x="48" y="567" font-size="21" font-weight="400" fill="#46566b" text-anchor="start">The angle triples illustrate a separate orientation with θ = 90°.</text>
+</g>
+</svg>

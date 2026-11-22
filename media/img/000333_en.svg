@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="graphic-title graphic-description" lang="en">
+<title id="graphic-title">Segmentation, object detection and quality metrics</title>
+<desc id="graphic-description">Pixel labels; Object boxes; Mask overlap; Quality metrics.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#28618a"/></marker></defs>
+<rect width="960" height="600" fill="#ffffff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="65" font-size="29" font-weight="700" fill="#1a2834">Segmentation, object detection and quality metrics</text>
+<text x="56" y="100" font-size="17" fill="#53616c">From image signals to geometry</text>
+<line x1="56" y1="118" x2="904" y2="118" stroke="#d6dbe0" stroke-width="2"/>
+<rect x="62" y="186" width="390" height="103" rx="8" fill="#ffffff" stroke="#273d51" stroke-width="2"/>
+<text x="257" y="233.0" font-size="23" font-weight="600" text-anchor="middle" fill="#1a2834">Pixel labels</text>
+<circle cx="84" cy="206" r="9" fill="#28618a"/>
+<rect x="508" y="186" width="390" height="103" rx="8" fill="#ffffff" stroke="#273d51" stroke-width="2"/>
+<text x="703" y="233.0" font-size="23" font-weight="600" text-anchor="middle" fill="#1a2834">Object boxes</text>
+<circle cx="530" cy="206" r="9" fill="#28618a"/>
+<rect x="508" y="353" width="390" height="103" rx="8" fill="#ffffff" stroke="#273d51" stroke-width="2"/>
+<text x="703" y="400.0" font-size="23" font-weight="600" text-anchor="middle" fill="#1a2834">Mask overlap</text>
+<circle cx="530" cy="373" r="9" fill="#28618a"/>
+<rect x="62" y="353" width="390" height="103" rx="8" fill="#ffffff" stroke="#273d51" stroke-width="2"/>
+<text x="257" y="400.0" font-size="23" font-weight="600" text-anchor="middle" fill="#1a2834">Quality metrics</text>
+<circle cx="84" cy="373" r="9" fill="#28618a"/>
+
+
+
+<line x1="56" y1="503" x2="904" y2="503" stroke="#d6dbe0" stroke-width="2"/>
+<text x="57" y="548" font-size="20" font-weight="700" fill="#1a2834">Model assumptions must match the sensing or planning task.</text>
+</g></svg>

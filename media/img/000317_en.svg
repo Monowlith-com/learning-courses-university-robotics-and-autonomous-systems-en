@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Torques at one joint</title>
+<desc id="description">Gravity has a horizontal lever arm. Friction torque opposes rotation.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="55" text-anchor="start" fill="#192634" font-size="34" font-weight="650">Torques at one joint</text>
+<text x="44" y="93" text-anchor="start" fill="#192634" font-size="20" font-weight="400">Rigid arm with a point mass and velocity-dependent friction</text>
+<polyline points="44.00,120.00 916.00,120.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="151.00,395.00 810.00,395.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="799.59,400.96 810.00,395.00 799.59,389.04" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="290.00,445.00 290.00,170.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="295.96,180.41 290.00,170.00 284.04,180.41" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="824" y="401" text-anchor="start" fill="#192634" font-size="21" font-weight="400">x</text>
+<text x="282" y="159" text-anchor="start" fill="#192634" font-size="21" font-weight="400">y</text>
+<polyline points="290.00,395.00 568.00,200.00" fill="none" stroke="#20567c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="372.00,395.00 371.99,393.43 371.94,391.87 371.87,390.31 371.76,388.74 371.63,387.19 371.46,385.63 371.27,384.08 371.05,382.53 370.79,380.98 370.51,379.44 370.20,377.91 369.86,376.38 369.49,374.86 369.09,373.35 368.66,371.84 368.20,370.34 367.72,368.85 367.21,367.38 366.67,365.91 366.10,364.45 365.50,363.00 364.87,361.57 364.22,360.14 363.54,358.73 362.84,357.34 362.11,355.95 361.35,354.58 360.56,353.23 359.75,351.89 358.92,350.56 358.06,349.26 357.17,347.97" fill="none" stroke="#192634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="367.98,353.18 357.17,347.97 358.15,359.93" fill="none" stroke="#192634" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="366" text-anchor="start" fill="#192634" font-size="27" font-weight="400">q</text>
+<polyline points="174.14,411.28 175.19,417.51 176.57,423.68 178.28,429.76 180.32,435.74 182.68,441.60 185.35,447.32 188.33,452.89 191.60,458.29 195.16,463.51 198.99,468.53 203.09,473.34 207.45,477.91 212.04,482.25 216.87,486.33 221.90,490.14 227.14,493.68 232.55,496.93 238.14,499.88 243.87,502.52 249.74,504.86 255.73,506.87 261.82,508.56 267.99,509.91 274.22,510.93 280.50,511.61 286.81,511.96 293.13,511.96 299.43,511.62 305.71,510.94 311.95,509.92 318.12,508.57 324.21,506.89" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="315.76,515.41 324.21,506.89 312.58,503.92" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="119" y="515" text-anchor="start" fill="#20567c" font-size="24" font-weight="650">Drive τ</text>
+<polyline points="197.36,325.19 200.81,320.83 204.48,316.63 208.33,312.62 212.38,308.80 216.61,305.17 221.00,301.75 225.55,298.55 230.26,295.57 235.09,292.82 240.06,290.30 245.14,288.02 250.33,286.00 255.60,284.22 260.96,282.69 266.38,281.43 271.85,280.43 277.37,279.69 282.92,279.22 288.48,279.01 294.05,279.07 299.61,279.40 305.14,279.99 310.64,280.85 316.09,281.97 321.49,283.36 326.81,284.99 332.04,286.89 337.18,289.03 342.21,291.41 347.12,294.04 351.90,296.90 356.53,299.98" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="344.56,299.18 356.53,299.98 351.17,289.25" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="244" text-anchor="start" fill="#903b2d" font-size="21" font-weight="650">Viscous friction</text>
+<text x="118" y="272" text-anchor="start" fill="#903b2d" font-size="21" font-weight="400">−bq̇</text>
+<circle cx="290" cy="395" r="10" fill="#fff" stroke="#192634" stroke-width="2"/>
+<circle cx="568" cy="200" r="13" fill="#f3ded9" stroke="#903b2d" stroke-width="2"/>
+<text x="590" y="197" text-anchor="start" fill="#903b2d" font-size="24" font-weight="650">m</text>
+<polyline points="568.00,217.00 568.00,365.00" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="562.04,354.59 568.00,365.00 573.96,354.59" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585" y="346" text-anchor="start" fill="#903b2d" font-size="26" font-weight="650">mg</text>
+<polyline points="568.00,374.00 568.00,523.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<polyline points="290.00,461.00 290.00,523.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<polyline points="290.00,522.00 568.00,522.00" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="557.59,527.96 568.00,522.00 557.59,516.04" fill="none" stroke="#5c6e7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="429" y="558" text-anchor="middle" fill="#192634" font-size="22" font-weight="400">Lever arm ℓ cos q</text>
+<text x="692" y="515" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">Shown for q̇ &gt; 0</text>
+</g>
+</svg>

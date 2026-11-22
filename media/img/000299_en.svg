@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Forces on a boom</title>
+<desc id="description">Upward support reactions at A and B, with weight and payload forces downwards.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="46" y="58" fill="#1b2836" font-size="34" text-anchor="start" font-weight="600">Forces on a boom</text>
+<text x="46" y="94" fill="#1b2836" font-size="20" text-anchor="start" font-weight="400">Free-body diagram with two supports and an overhanging load</text>
+<line x1="46.000" y1="119.000" x2="914.000" y2="119.000" stroke="#afbbc3" stroke-width="1" stroke-linecap="round"/>
+<rect x="138.000" y="329.000" width="704" height="18" fill="#ecf1f4" stroke="#1b2836" stroke-width="2"/>
+<line x1="377.000" y1="230.000" x2="377.000" y2="325.000" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="377.000" y1="325.000" x2="370.728" y2="314.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="377.000" y1="325.000" x2="383.272" y2="314.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/>
+<line x1="797.000" y1="189.000" x2="797.000" y2="325.000" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="797.000" y1="325.000" x2="790.728" y2="314.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="797.000" y1="325.000" x2="803.272" y2="314.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/>
+<text x="377" y="211" fill="#9b3627" font-size="25" text-anchor="middle" font-weight="600">30 N</text>
+<text x="797" y="173" fill="#9b3627" font-size="25" text-anchor="middle" font-weight="600">60 N</text>
+<line x1="167.000" y1="448.000" x2="167.000" y2="352.000" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="167.000" y1="352.000" x2="173.272" y2="362.230" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="167.000" y1="352.000" x2="160.728" y2="362.230" stroke="#195077" stroke-width="3" stroke-linecap="round"/>
+<line x1="671.000" y1="448.000" x2="671.000" y2="352.000" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="671.000" y1="352.000" x2="677.272" y2="362.230" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="671.000" y1="352.000" x2="664.728" y2="362.230" stroke="#195077" stroke-width="3" stroke-linecap="round"/>
+<line x1="72.000" y1="338.000" x2="157.000" y2="338.000" stroke="#195077" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6"/><line x1="157.000" y1="338.000" x2="146.770" y2="344.272" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="157.000" y1="338.000" x2="146.770" y2="331.728" stroke="#195077" stroke-width="3" stroke-linecap="round"/>
+<text x="81" y="316" fill="#195077" font-size="25" text-anchor="middle" font-weight="600">Aₓ</text>
+<text x="177" y="442" fill="#195077" font-size="25" text-anchor="start" font-weight="600">Aᵧ</text>
+<text x="681" y="442" fill="#195077" font-size="25" text-anchor="start" font-weight="600">Bᵧ</text>
+<text x="167" y="310" fill="#1b2836" font-size="26" text-anchor="middle" font-weight="600">A</text>
+<text x="671" y="310" fill="#1b2836" font-size="26" text-anchor="middle" font-weight="600">B</text>
+<circle cx="167.000" cy="338.000" r="6" fill="#fff" stroke="#1b2836" stroke-width="2"/>
+<circle cx="671.000" cy="338.000" r="6" fill="#fff" stroke="#1b2836" stroke-width="2"/>
+<line x1="136.000" y1="493.000" x2="867.000" y2="493.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/><line x1="867.000" y1="493.000" x2="856.770" y2="499.272" stroke="#617180" stroke-width="2" stroke-linecap="round"/><line x1="867.000" y1="493.000" x2="856.770" y2="486.728" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="895" y="500" fill="#617180" font-size="23" text-anchor="middle" font-weight="400">x</text>
+<line x1="167.000" y1="486.000" x2="167.000" y2="500.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="167" y="527" fill="#1b2836" font-size="22" text-anchor="middle" font-weight="400">0 m</text>
+<line x1="377.000" y1="486.000" x2="377.000" y2="500.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="377" y="527" fill="#1b2836" font-size="22" text-anchor="middle" font-weight="400">0.25 m</text>
+<line x1="671.000" y1="486.000" x2="671.000" y2="500.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="671" y="527" fill="#1b2836" font-size="22" text-anchor="middle" font-weight="400">0.60 m</text>
+<line x1="797.000" y1="486.000" x2="797.000" y2="500.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="797" y="527" fill="#1b2836" font-size="22" text-anchor="middle" font-weight="400">0.75 m</text>
+<text x="46" y="568" fill="#617180" font-size="19" text-anchor="start" font-weight="400">Force arrows are schematic</text>
+</g>
+</svg>

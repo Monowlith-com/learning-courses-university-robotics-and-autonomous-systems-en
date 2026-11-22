@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en" font-family="system-ui, sans-serif">
+  <title id="title">Contact force for three virtual stiffnesses</title>
+  <desc id="desc">Straight lines for virtual spring stiffnesses of 100, 300 and 600 newtons per metre.</desc>
+  <rect x="0" y="0" width="960" height="600" fill="#fff" />
+  <text x="42" y="55" font-size="31" fill="#152233" font-weight="600">Contact force for three virtual stiffnesses</text>
+  <line x1="42" y1="72" x2="918" y2="72" stroke="#d5dee8" stroke-width="2" />
+  <text x="96" y="145" font-size="19" fill="#152233">Contact force f [N]</text>
+  <line x1="96.0" y1="163" x2="96.0" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="96.0" y="512" font-size="17" fill="#5a6980" text-anchor="middle">0</text>
+  <line x1="226.16666666666666" y1="163" x2="226.16666666666666" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="226.16666666666666" y="512" font-size="17" fill="#5a6980" text-anchor="middle">5</text>
+  <line x1="356.3333333333333" y1="163" x2="356.3333333333333" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="356.3333333333333" y="512" font-size="17" fill="#5a6980" text-anchor="middle">10</text>
+  <line x1="486.5" y1="163" x2="486.5" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="486.5" y="512" font-size="17" fill="#5a6980" text-anchor="middle">15</text>
+  <line x1="616.6666666666666" y1="163" x2="616.6666666666666" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="616.6666666666666" y="512" font-size="17" fill="#5a6980" text-anchor="middle">20</text>
+  <line x1="746.8333333333334" y1="163" x2="746.8333333333334" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="746.8333333333334" y="512" font-size="17" fill="#5a6980" text-anchor="middle">25</text>
+  <line x1="877.0" y1="163" x2="877.0" y2="488" stroke="#d5dee8" stroke-width="1" />
+  <text x="877.0" y="512" font-size="17" fill="#5a6980" text-anchor="middle">30</text>
+  <line x1="96" y1="488.0" x2="877" y2="488.0" stroke="#d5dee8" stroke-width="1" />
+  <text x="87" y="493.0" font-size="17" fill="#5a6980" text-anchor="end">0</text>
+  <line x1="96" y1="418.10752688172045" x2="877" y2="418.10752688172045" stroke="#d5dee8" stroke-width="1" />
+  <text x="87" y="423.10752688172045" font-size="17" fill="#5a6980" text-anchor="end">2</text>
+  <line x1="96" y1="348.2150537634409" x2="877" y2="348.2150537634409" stroke="#d5dee8" stroke-width="1" />
+  <text x="87" y="353.2150537634409" font-size="17" fill="#5a6980" text-anchor="end">4</text>
+  <line x1="96" y1="278.32258064516134" x2="877" y2="278.32258064516134" stroke="#d5dee8" stroke-width="1" />
+  <text x="87" y="283.32258064516134" font-size="17" fill="#5a6980" text-anchor="end">6</text>
+  <line x1="96" y1="208.43010752688173" x2="877" y2="208.43010752688173" stroke="#d5dee8" stroke-width="1" />
+  <text x="87" y="213.43010752688173" font-size="17" fill="#5a6980" text-anchor="end">8</text>
+  <line x1="96" y1="163" x2="96" y2="488" stroke="#152233" stroke-width="2" />
+  <line x1="96" y1="488" x2="877" y2="488" stroke="#152233" stroke-width="2" />
+  <line x1="616.6666666666666" y1="488.0" x2="616.6666666666666" y2="163.0" stroke="#5a6980" stroke-width="1.4" stroke-dasharray="3 6" />
+  <polyline points="96.000,488.000 877.000,398.138" fill="none" stroke="#125978" stroke-width="3.4" stroke-dasharray="3 5" stroke-linejoin="round" />
+  <circle cx="616.6666666666666" cy="428.0921658986175" r="6" fill="#fff" stroke="#125978" stroke-width="2" />
+  <line x1="112" y1="107" x2="143" y2="107" stroke="#125978" stroke-width="3" stroke-dasharray="3 5" />
+  <text x="154" y="113" font-size="17" fill="#152233">Kᵣ = 100 N/m</text>
+  <polyline points="96.000,488.000 877.000,278.323" fill="none" stroke="#152233" stroke-width="3.4" stroke-dasharray="10 5" stroke-linejoin="round" />
+  <rect x="611.6666666666666" y="343.2150537634409" width="10" height="10" fill="#fff" stroke="#152233" stroke-width="2" />
+  <line x1="373" y1="107" x2="404" y2="107" stroke="#152233" stroke-width="3" stroke-dasharray="10 5" />
+  <text x="415" y="113" font-size="17" fill="#152233">Kᵣ = 300 N/m</text>
+  <polyline points="96.000,488.000 877.000,173.484" fill="none" stroke="#9a421c" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="609.667,278.323 616.667,271.323 623.667,278.323 616.667,285.323" fill="#fff" stroke="#152233" stroke-width="1.5" />
+  <line x1="636" y1="107" x2="667" y2="107" stroke="#9a421c" stroke-width="3" />
+  <text x="678" y="113" font-size="17" fill="#152233">Kᵣ = 600 N/m</text>
+  <text x="877" y="548" font-size="19" fill="#152233" text-anchor="end">Reference displacement x_d [mm]</text>
+</svg>

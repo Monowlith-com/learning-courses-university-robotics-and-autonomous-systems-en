@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Velocity contributions at a two-joint arm</title>
+<desc id="description">Both contributions point upwards for the extended arm. They are perpendicular for the bent arm.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="55" text-anchor="start" fill="#192634" font-size="34" font-weight="650">Velocity contributions at a two-joint arm</text>
+<text x="44" y="93" text-anchor="start" fill="#192634" font-size="20" font-weight="400">The same joint rates in two different configurations</text>
+<polyline points="44.00,120.00 916.00,120.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="480.00,153.00 480.00,505.00" fill="none" stroke="#afbbc3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="181" text-anchor="middle" fill="#192634" font-size="25" font-weight="650">Extended arm</text>
+<text x="235" y="210" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">q₂ = 0°</text>
+<polyline points="80.00,383.00 255.50,383.00" fill="none" stroke="#20567c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="255.50,383.00 384.20,383.00" fill="none" stroke="#20567c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80" cy="383" r="8" fill="#fff" stroke="#192634" stroke-width="2"/>
+<circle cx="255.5" cy="383" r="8" fill="#fff" stroke="#192634" stroke-width="2"/>
+<circle cx="158" cy="383" r="10" fill="#f3ded9" stroke="#903b2d" stroke-width="2"/>
+<circle cx="353.0" cy="383" r="10" fill="#f3ded9" stroke="#903b2d" stroke-width="2"/>
+<text x="158" y="415" text-anchor="middle" fill="#192634" font-size="23" font-weight="400">m₁</text>
+<text x="370.0" y="414" text-anchor="start" fill="#192634" font-size="23" font-weight="400">m₂</text>
+<polyline points="344.00,372.00 344.00,316.00" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="349.96,326.41 344.00,316.00 338.04,326.41" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="362.00,372.00 362.00,321.00" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="367.96,331.41 362.00,321.00 356.04,331.41" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330.0" y="321" text-anchor="end" fill="#20567c" font-size="21" font-weight="650">vᴸ</text>
+<text x="374.0" y="326" text-anchor="start" fill="#903b2d" font-size="21" font-weight="650">vᵇ</text>
+<text x="235" y="478" text-anchor="middle" fill="#192634" font-size="23" font-weight="650">T = 0.168 J    V = 0 J</text>
+<text x="708" y="181" text-anchor="middle" fill="#192634" font-size="25" font-weight="650">Bent arm</text>
+<text x="708" y="210" text-anchor="middle" fill="#192634" font-size="21" font-weight="400">q₂ = 90°</text>
+<polyline points="553.00,383.00 728.50,383.00" fill="none" stroke="#20567c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="728.50,383.00 728.50,254.30" fill="none" stroke="#20567c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="553" cy="383" r="8" fill="#fff" stroke="#192634" stroke-width="2"/>
+<circle cx="728.5" cy="383" r="8" fill="#fff" stroke="#192634" stroke-width="2"/>
+<circle cx="631" cy="383" r="10" fill="#f3ded9" stroke="#903b2d" stroke-width="2"/>
+<circle cx="728.5" cy="285.5" r="10" fill="#f3ded9" stroke="#903b2d" stroke-width="2"/>
+<text x="631" y="415" text-anchor="middle" fill="#192634" font-size="23" font-weight="400">m₁</text>
+<text x="745.5" y="290.5" text-anchor="start" fill="#192634" font-size="23" font-weight="400">m₂</text>
+<polyline points="728.50,275.50 728.50,220.50" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="734.46,230.91 728.50,220.50 722.54,230.91" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="718.50,285.50 668.50,285.50" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="678.91,279.54 668.50,285.50 678.91,291.46" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="755.0" y="242.0" text-anchor="start" fill="#20567c" font-size="21" font-weight="650">vᴸ</text>
+<text x="671.5" y="271.5" text-anchor="middle" fill="#903b2d" font-size="21" font-weight="650">vᵇ</text>
+<text x="708" y="478" text-anchor="middle" fill="#192634" font-size="23" font-weight="650">T = 0.087 J    V = 2.943 J</text>
+<polyline points="67.00,552.00 108.00,552.00" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="97.59,557.96 108.00,552.00 97.59,546.04" fill="none" stroke="#20567c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="559" text-anchor="start" fill="#192634" font-size="19" font-weight="400">vᴸ    motion of the elbow</text>
+<polyline points="520.00,552.00 561.00,552.00" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polyline points="550.59,557.96 561.00,552.00 550.59,546.04" fill="none" stroke="#903b2d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="577" y="559" text-anchor="start" fill="#192634" font-size="19" font-weight="400">vᵇ    rotation of link 2</text>
+</g>
+</svg>

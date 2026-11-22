@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="svg-title svg-desc" lang="en">
+<title id="svg-title">Identities and permissions in robot networks</title>
+<desc id="svg-desc">Node identity; Signature check; Topic permissions; Allowed message. Status publish: allow, Drive publish: deny, Test cases: 4</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="44" y="51" font-size="29" font-weight="600" fill="#1a2a37">Identities and permissions in robot</text>
+<text x="44" y="83" font-size="29" font-weight="600" fill="#1a2a37">networks</text>
+<text x="44" y="126" font-size="20" fill="#526473">Teaching function model</text>
+<line x1="44" y1="148" x2="916" y2="148" stroke="#aeb9c2" stroke-width="1.5"/>
+<rect x="45" y="185" width="194" height="142" rx="9" fill="#fff" stroke="#7b8e9e" stroke-width="2"/>
+<text x="60" y="211" font-size="17" fill="#526473">01</text>
+<text x="142" y="263.0" font-size="19" text-anchor="middle" font-weight="600" fill="#17364b">Node identity</text>
+<path d="M 246 257 h 19 l -6 -6 m 6 6 l -6 6" fill="none" stroke="#276285" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="273" y="185" width="194" height="142" rx="9" fill="#fff" stroke="#7b8e9e" stroke-width="2"/>
+<text x="288" y="211" font-size="17" fill="#526473">02</text>
+<text x="370" y="263.0" font-size="19" text-anchor="middle" font-weight="600" fill="#17364b">Signature check</text>
+<path d="M 474 257 h 19 l -6 -6 m 6 6 l -6 6" fill="none" stroke="#276285" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="501" y="185" width="194" height="142" rx="9" fill="#fff" stroke="#7b8e9e" stroke-width="2"/>
+<text x="516" y="211" font-size="17" fill="#526473">03</text>
+<text x="598" y="263.0" font-size="19" text-anchor="middle" font-weight="600" fill="#17364b">Topic permissions</text>
+<path d="M 702 257 h 19 l -6 -6 m 6 6 l -6 6" fill="none" stroke="#276285" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="729" y="185" width="194" height="142" rx="9" fill="#fff" stroke="#7b8e9e" stroke-width="2"/>
+<text x="744" y="211" font-size="17" fill="#526473">04</text>
+<text x="826" y="263.0" font-size="19" text-anchor="middle" font-weight="600" fill="#17364b">Allowed message</text>
+<text x="46" y="384" font-size="22" font-weight="600" fill="#263d50">Worked-case values</text>
+<line x1="46" y1="401" x2="914" y2="401" stroke="#aeb9c2"/>
+<rect x="46" y="422" width="271" height="94" rx="6" fill="#fff" stroke="#c7d0d7" stroke-width="1.5"/>
+<text x="59" y="451" font-size="17" fill="#526473">Status publish</text>
+<text x="59" y="489" font-size="24" font-weight="600" fill="#17364b">allow</text>
+<rect x="342" y="422" width="271" height="94" rx="6" fill="#fff" stroke="#c7d0d7" stroke-width="1.5"/>
+<text x="355" y="451" font-size="17" fill="#526473">Drive publish</text>
+<text x="355" y="489" font-size="24" font-weight="600" fill="#17364b">deny</text>
+<rect x="638" y="422" width="271" height="94" rx="6" fill="#fff" stroke="#c7d0d7" stroke-width="1.5"/>
+<text x="651" y="451" font-size="17" fill="#526473">Test cases</text>
+<text x="651" y="489" font-size="24" font-weight="600" fill="#17364b">4</text>
+<text x="46" y="564" font-size="17" fill="#526473">Simplified model assumptions; not an operational clearance.</text>
+</g></svg>

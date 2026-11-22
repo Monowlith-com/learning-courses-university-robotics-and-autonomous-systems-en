@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Position during an accelerating test run</title>
+<desc id="desc">Tangent and secant show instantaneous and average velocity on the same curve.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs>
+<marker id="axis-tip" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 z" fill="#64788a"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="56" y="61" font-size="32" fill="#182939" text-anchor="start" font-weight="700">Position during an accelerating test run</text>
+<line x1="56" y1="90" x2="904" y2="90" stroke="#bdc9d2" stroke-width="1"/>
+<line x1="130" y1="475" x2="795" y2="475" stroke="#64788a" stroke-width="2" marker-end="url(#axis-tip)"/>
+<line x1="130" y1="475" x2="130" y2="135" stroke="#64788a" stroke-width="2" marker-end="url(#axis-tip)"/>
+<text x="793" y="520" font-size="20" fill="#182939" text-anchor="end" font-weight="400">t [s]</text>
+<text x="113" y="140" font-size="20" fill="#182939" text-anchor="end" font-weight="400">x [m]</text>
+<line x1="130" y1="470" x2="130" y2="481" stroke="#64788a" stroke-width="1.5"/>
+<text x="130" y="501" font-size="16" fill="#182939" text-anchor="middle" font-weight="400">0</text>
+<line x1="285.0" y1="470" x2="285.0" y2="481" stroke="#64788a" stroke-width="1.5"/>
+<text x="285.0" y="501" font-size="16" fill="#182939" text-anchor="middle" font-weight="400">0.25</text>
+<line x1="440.0" y1="470" x2="440.0" y2="481" stroke="#64788a" stroke-width="1.5"/>
+<text x="440.0" y="501" font-size="16" fill="#182939" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="595.0" y1="470" x2="595.0" y2="481" stroke="#64788a" stroke-width="1.5"/>
+<text x="595.0" y="501" font-size="16" fill="#182939" text-anchor="middle" font-weight="400">0.75</text>
+<line x1="750" y1="470" x2="750" y2="481" stroke="#64788a" stroke-width="1.5"/>
+<text x="750" y="501" font-size="16" fill="#182939" text-anchor="middle" font-weight="400">1</text>
+<line x1="130" y1="375.0" x2="750" y2="375.0" stroke="#dde4e8" stroke-width="1"/>
+<line x1="124" y1="375.0" x2="135" y2="375.0" stroke="#64788a" stroke-width="1.5"/>
+<text x="115" y="380.0" font-size="16" fill="#182939" text-anchor="end" font-weight="400">0.5</text>
+<line x1="130" y1="275" x2="750" y2="275" stroke="#dde4e8" stroke-width="1"/>
+<line x1="124" y1="275" x2="135" y2="275" stroke="#64788a" stroke-width="1.5"/>
+<text x="115" y="280" font-size="16" fill="#182939" text-anchor="end" font-weight="400">1</text>
+<line x1="130" y1="175.0" x2="750" y2="175.0" stroke="#dde4e8" stroke-width="1"/>
+<line x1="124" y1="175.0" x2="135" y2="175.0" stroke="#64788a" stroke-width="1.5"/>
+<text x="115" y="180.0" font-size="16" fill="#182939" text-anchor="end" font-weight="400">1.5</text>
+<path d="M130 475 Q440 425 750 175" fill="none" stroke="#194e72" stroke-width="4"/>
+<line x1="285.0" y1="450.0" x2="675.6" y2="261.0" stroke="#166659" stroke-width="3.5" stroke-dasharray="9 7"/>
+<line x1="440.0" y1="375.0" x2="595.0" y2="287.5" stroke="#9b480e" stroke-width="3.5"/>
+<circle cx="130" cy="475.0" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<circle cx="285.0" cy="437.5" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<circle cx="440.0" cy="375.0" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<circle cx="595.0" cy="287.5" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<circle cx="750" cy="175.0" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<line x1="92" y1="554" x2="134" y2="554" stroke="#194e72" stroke-width="4"/>
+<text x="147" y="560" font-size="18" fill="#182939" text-anchor="start" font-weight="400">Position curve</text>
+<line x1="300" y1="554" x2="342" y2="554" stroke="#166659" stroke-width="3.5" stroke-dasharray="9 7"/>
+<text x="355" y="560" font-size="18" fill="#182939" text-anchor="start" font-weight="400">Tangent</text>
+<line x1="508" y1="554" x2="550" y2="554" stroke="#9b480e" stroke-width="3.5"/>
+<text x="563" y="560" font-size="18" fill="#182939" text-anchor="start" font-weight="400">Secant</text>
+<circle cx="735" cy="554" r="5" fill="#fff" stroke="#194e72" stroke-width="2.5"/>
+<text x="771" y="560" font-size="18" fill="#182939" text-anchor="start" font-weight="400">Sample points</text>
+</g>
+</svg>

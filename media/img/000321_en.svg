@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en" font-family="system-ui, sans-serif">
+  <title id="title">Disturbance paths in joint feedback</title>
+  <desc id="desc">A load torque enters at the plant. Offset and noise enter on the return path.</desc>
+  <rect x="0" y="0" width="960" height="600" fill="#fff" />
+  <text x="42" y="55" font-size="31" fill="#152233" font-weight="600">Disturbance paths in joint feedback</text>
+  <line x1="42" y1="72" x2="918" y2="72" stroke="#d5dee8" stroke-width="2" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#152233" />
+    </marker>
+  </defs>
+  <rect x="232" y="207" width="195" height="90" rx="9" fill="#fff" stroke="#152233" stroke-width="2" />
+  <text x="329.5" y="243" font-size="22" fill="#152233" text-anchor="middle" font-weight="600">Controller</text>
+  <text x="329.5" y="273" font-size="20" fill="#152233" text-anchor="middle">τ = Kₚ · e − Kᴅ · q̇</text>
+  <rect x="568" y="207" width="252" height="90" rx="9" fill="#fff" stroke="#152233" stroke-width="2" />
+  <text x="694.0" y="243" font-size="22" fill="#152233" text-anchor="middle" font-weight="600">Joint plant</text>
+  <text x="694.0" y="273" font-size="20" fill="#152233" text-anchor="middle">J · q̈ + B · q̇ = τ + d</text>
+  <rect x="568" y="378" width="252" height="90" rx="9" fill="#fff" stroke="#152233" stroke-width="2" />
+  <text x="694.0" y="414" font-size="22" fill="#152233" text-anchor="middle" font-weight="600">Encoder reading</text>
+  <text x="694.0" y="444" font-size="20" fill="#152233" text-anchor="middle">y = q + b + n</text>
+  <circle cx="146" cy="252" r="21" fill="white" stroke="#152233" stroke-width="2" />
+  <text x="146" y="259" font-size="23" fill="#152233" text-anchor="middle">Σ</text>
+  <circle cx="498" cy="252" r="21" fill="white" stroke="#152233" stroke-width="2" />
+  <text x="498" y="259" font-size="23" fill="#152233" text-anchor="middle">Σ</text>
+  <polyline points="48.000,252.000 125.000,252.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="48" y="230" font-size="16" fill="#152233">Reference r</text>
+  <polyline points="167.000,252.000 230.000,252.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="192" y="237" font-size="18" fill="#152233">e</text>
+  <polyline points="427.000,252.000 477.000,252.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="448" y="237" font-size="18" fill="#152233">τ</text>
+  <polyline points="519.000,252.000 566.000,252.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="498.000,141.000 498.000,230.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="498" y="125" font-size="20" fill="#9a421c" text-anchor="middle">Load torque d</text>
+  <polyline points="820.000,252.000 883.000,252.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="879" y="233" font-size="19" fill="#152233">q</text>
+  <polyline points="857.000,252.000 857.000,423.000 822.000,423.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <polyline points="694.000,331.000 694.000,376.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="705" y="356" font-size="17" fill="#125978">Offset b + noise n</text>
+  <polyline points="568.000,423.000 146.000,423.000 146.000,275.000" fill="none" stroke="#152233" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)" />
+  <text x="372" y="452" font-size="20" fill="#125978" text-anchor="middle">Measurement y</text>
+  <text x="109" y="244" font-size="15" fill="#152233">+</text>
+  <text x="159" y="291" font-size="15" fill="#152233">−</text>
+  <text x="42" y="547" font-size="19" fill="#5a6980">Sign convention: All angles and torques are signed.</text>
+</svg>

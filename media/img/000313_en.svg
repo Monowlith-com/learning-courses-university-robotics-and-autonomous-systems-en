@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Frames on the two-joint arm</title>
+<desc id="desc">The base and elbow have parallel axes. The tool axes are rotated through a right angle.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs>
+<marker id="tipteal" markerWidth="8" markerHeight="8" refX="6.6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 z" fill="#15695c"/></marker>
+<marker id="tiprust" markerWidth="8" markerHeight="8" refX="6.6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 z" fill="#934410"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="56" y="61" font-size="32" fill="#1b2d3b" text-anchor="start" font-weight="700">Frames on the two-joint arm</text>
+<line x1="56" y1="89" x2="904" y2="89" stroke="#bdc9d2" stroke-width="1"/>
+<line x1="176" y1="460" x2="526" y2="460" stroke="#174f78" stroke-width="10"/>
+<line x1="526" y1="460" x2="526" y2="226.666667" stroke="#174f78" stroke-width="10"/>
+<path d="M581 460 A55 55 0 0 0 526 405" fill="none" stroke="#934410" stroke-width="3" marker-end="url(#tiprust)"/>
+<text x="591" y="412" font-size="20" fill="#934410" text-anchor="start" font-weight="400">q₂ = π/2</text>
+<text x="351" y="438" font-size="23" fill="#174f78" text-anchor="middle" font-weight="400">ℓ₁</text>
+<text x="541" y="326" font-size="23" fill="#174f78" text-anchor="start" font-weight="400">ℓ₂</text>
+<circle cx="176" cy="460" r="10" fill="#174f78" stroke="#fff" stroke-width="1.5"/>
+<circle cx="526" cy="460" r="10" fill="#174f78" stroke="#fff" stroke-width="1.5"/>
+<circle cx="526" cy="226.666667" r="10" fill="#15695c" stroke="#fff" stroke-width="1.5"/>
+<line x1="176" y1="460" x2="246" y2="460" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="254" y="481" font-size="20" fill="#15695c" text-anchor="start" font-weight="400">x₀</text>
+<line x1="176" y1="460" x2="176" y2="385" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="184" y="372" font-size="20" fill="#15695c" text-anchor="start" font-weight="400">y₀</text>
+<line x1="526" y1="460" x2="600" y2="460" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="608" y="481" font-size="20" fill="#15695c" text-anchor="start" font-weight="400">x₁</text>
+<line x1="526" y1="460" x2="526" y2="388" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="534" y="375" font-size="20" fill="#15695c" text-anchor="start" font-weight="400">y₁</text>
+<line x1="526" y1="226.666667" x2="526" y2="148.666667" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="534" y="135.666667" font-size="20" fill="#15695c" text-anchor="start" font-weight="400">xW</text>
+<line x1="526" y1="226.666667" x2="443" y2="226.666667" stroke="#15695c" stroke-width="2.4" marker-end="url(#tipteal)"/>
+<text x="431" y="247.666667" font-size="20" fill="#15695c" text-anchor="end" font-weight="400">yW</text>
+<text x="176" y="525" font-size="20" fill="#1b2d3b" text-anchor="middle" font-weight="700">Base {0}</text>
+<text x="526" y="525" font-size="20" fill="#1b2d3b" text-anchor="middle" font-weight="700">Elbow {1}</text>
+<text x="615" y="211" font-size="20" fill="#1b2d3b" text-anchor="start" font-weight="700">Tool {W}</text>
+<text x="615" y="242" font-size="20" fill="#1b2d3b" text-anchor="start" font-weight="400">(0.60; 0.40) m</text>
+<text x="359" y="557" font-size="19" fill="#1b2d3b" text-anchor="middle" font-weight="400">q₁ = 0</text>
+</g>
+</svg>

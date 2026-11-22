@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Tool velocity and joint rates</title>
+<desc id="desc">At the right-angle configuration, the map of the rates fills an ellipse. At full extension, it becomes a line segment.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs>
+<marker id="tip" markerWidth="8" markerHeight="8" refX="6.6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 z" fill="#637789"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="56" y="61" font-size="32" fill="#1b2d3b" text-anchor="start" font-weight="700">Tool velocity and joint rates</text>
+<line x1="56" y1="89" x2="904" y2="89" stroke="#bdc9d2" stroke-width="1"/>
+<text x="246" y="135" font-size="22" fill="#1b2d3b" text-anchor="middle" font-weight="700">Right-angle configuration</text>
+<path d="M185.600 250.400 L181.927 250.579 L178.506 251.114 L175.352 252.005 L172.477 253.246 L169.892 254.834 L167.607 256.762 L165.631 259.023 L163.973 261.607 L162.639 264.504 L161.633 267.703 L160.961 271.192 L160.624 274.955 L160.624 278.980 L160.961 283.249 L161.633 287.747 L162.639 292.454 L163.973 297.353 L165.631 302.424 L167.607 307.648 L169.892 313.003 L172.477 318.469 L175.352 324.023 L178.506 329.645 L181.927 335.311 L185.600 341.000 L189.512 346.689 L193.646 352.355 L197.988 357.977 L202.518 363.531 L207.221 368.997 L212.076 374.352 L217.066 379.576 L222.169 384.647 L227.367 389.546 L232.638 394.253 L237.961 398.751 L243.317 403.020 L248.683 407.045 L254.039 410.808 L259.362 414.297 L264.633 417.496 L269.831 420.393 L274.934 422.977 L279.924 425.238 L284.779 427.166 L289.482 428.754 L294.012 429.995 L298.354 430.886 L302.488 431.421 L306.400 431.600 L310.073 431.421 L313.494 430.886 L316.648 429.995 L319.523 428.754 L322.108 427.166 L324.393 425.238 L326.369 422.977 L328.027 420.393 L329.361 417.496 L330.367 414.297 L331.039 410.808 L331.376 407.045 L331.376 403.020 L331.039 398.751 L330.367 394.253 L329.361 389.546 L328.027 384.647 L326.369 379.576 L324.393 374.352 L322.108 368.997 L319.523 363.531 L316.648 357.977 L313.494 352.355 L310.073 346.689 L306.400 341.000 L302.488 335.311 L298.354 329.645 L294.012 324.023 L289.482 318.469 L284.779 313.003 L279.924 307.648 L274.934 302.424 L269.831 297.353 L264.633 292.454 L259.362 287.747 L254.039 283.249 L248.683 278.980 L243.317 274.955 L237.961 271.192 L232.638 267.703 L227.367 264.504 L222.169 261.607 L217.066 259.023 L212.076 256.762 L207.221 254.834 L202.518 253.246 L197.988 252.005 L193.646 251.114 L189.512 250.579 L185.600 250.400 Z" fill="#e7f0f6" stroke="#174f78" stroke-width="3"/>
+<line x1="91" y1="341" x2="402" y2="341" stroke="#637789" stroke-width="2" marker-end="url(#tip)"/>
+<line x1="246" y1="517" x2="246" y2="159" stroke="#637789" stroke-width="2" marker-end="url(#tip)"/>
+<text x="403" y="369" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">vₓ [m/s]</text>
+<text x="234" y="175" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">vᵧ [m/s]</text>
+<text x="236" y="364" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">0</text>
+<line x1="240" y1="492" x2="252" y2="492" stroke="#637789" stroke-width="1.5"/>
+<text x="233" y="498" font-size="16" fill="#1b2d3b" text-anchor="end" font-weight="400">-1</text>
+<line x1="240" y1="190" x2="252" y2="190" stroke="#637789" stroke-width="1.5"/>
+<text x="233" y="196" font-size="16" fill="#1b2d3b" text-anchor="end" font-weight="400">1</text>
+<text x="246" y="554" font-size="20" fill="#1b2d3b" text-anchor="middle" font-weight="400">q₂ = π/2</text>
+<text x="718" y="135" font-size="22" fill="#1b2d3b" text-anchor="middle" font-weight="700">Extended configuration</text>
+<line x1="563" y1="341" x2="874" y2="341" stroke="#637789" stroke-width="2" marker-end="url(#tip)"/>
+<line x1="718" y1="517" x2="718" y2="159" stroke="#637789" stroke-width="2" marker-end="url(#tip)"/>
+<text x="875" y="369" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">vₓ [m/s]</text>
+<text x="706" y="175" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">vᵧ [m/s]</text>
+<text x="708" y="364" font-size="17" fill="#1b2d3b" text-anchor="end" font-weight="400">0</text>
+<line x1="712" y1="492" x2="724" y2="492" stroke="#637789" stroke-width="1.5"/>
+<text x="705" y="498" font-size="16" fill="#1b2d3b" text-anchor="end" font-weight="400">-1</text>
+<line x1="712" y1="190" x2="724" y2="190" stroke="#637789" stroke-width="1.5"/>
+<text x="705" y="196" font-size="16" fill="#1b2d3b" text-anchor="end" font-weight="400">1</text>
+<line x1="718" y1="178.36802282453797" x2="718" y2="503.631977175462" stroke="#934410" stroke-width="5"/>
+<circle cx="718" cy="178.36802282453797" r="5" fill="#934410" stroke="#fff" stroke-width="1.5"/>
+<circle cx="718" cy="503.631977175462" r="5" fill="#934410" stroke="#fff" stroke-width="1.5"/>
+<text x="718" y="554" font-size="20" fill="#1b2d3b" text-anchor="middle" font-weight="400">q₂ = 0</text>
+</g>
+</svg>

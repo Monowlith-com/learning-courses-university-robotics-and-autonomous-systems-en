@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Torque profile with two limits</title>
+  <desc id="description">From zero to two seconds, the model commands 0.80 newton metres and delivers 0.60. From two to seven seconds, actual and commanded torque agree at 0.20, and then at 0.10 newton metres until ten seconds. A reference line marks the continuous limit of 0.35 newton metres.</desc>
+  <defs>
+  <marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6">
+    <path d="M1 1 L10 6 L1 11 Z" fill="#214f77"/>
+  </marker>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8">
+    <rect width="8" height="8" fill="#fff"/>
+    <path d="M-2 2 L2 -2 M0 8 L8 0 M6 10 L10 6" fill="none" stroke="#a5b0ba" stroke-width="1.05"/>
+  </pattern>
+</defs>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <rect x="0" y="0" width="960" height="600" fill="#fff" stroke="none" stroke-width="1.7"/>
+    <text x="59" y="58" font-size="33" font-weight="700" text-anchor="start" fill="#17222e">Torque profile with two limits</text>
+    <text x="59" y="89" font-size="18" text-anchor="start" fill="#4b5967">Instantaneous saturation and continuous thermal operation in the numerical model</text>
+    <line x1="59" y1="108" x2="900" y2="108" stroke="#d3d9df" stroke-width="1.6"/>
+    <text x="60" y="146" font-size="17.5" font-weight="700" text-anchor="start" fill="#17222e">Torque τ [N·m]</text>
+    <line x1="128" y1="469" x2="871" y2="469" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="475" font-size="16" text-anchor="end" fill="#4b5967">0.00</text>
+    <line x1="128" y1="436.4" x2="871" y2="436.4" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="442.4" font-size="16" text-anchor="end" fill="#4b5967">0.10</text>
+    <line x1="128" y1="403.8" x2="871" y2="403.8" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="409.8" font-size="16" text-anchor="end" fill="#4b5967">0.20</text>
+    <line x1="128" y1="354.9" x2="871" y2="354.9" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="360.9" font-size="16" text-anchor="end" fill="#4b5967">0.35</text>
+    <line x1="128" y1="273.4" x2="871" y2="273.4" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="279.4" font-size="16" text-anchor="end" fill="#4b5967">0.60</text>
+    <line x1="128" y1="208.2" x2="871" y2="208.2" stroke="#d3d9df" stroke-width="1.2"/>
+    <text x="113" y="214.2" font-size="16" text-anchor="end" fill="#4b5967">0.80</text>
+    <rect x="128" y="208.2" width="144" height="65.19999999999999" fill="url(#hatch)" stroke="#758390" stroke-width="1.5"/>
+    <text x="203" y="189" font-size="17" font-weight="700" text-anchor="middle" fill="#17222e">Saturation</text>
+    <path d="M128 164 V469 H880" fill="none" stroke="#17222e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="128" y1="469" x2="128" y2="477" stroke="#17222e" stroke-width="1.8"/>
+    <text x="128" y="501" font-size="17" text-anchor="middle" fill="#17222e">0</text>
+    <line x1="272" y1="469" x2="272" y2="477" stroke="#17222e" stroke-width="1.8"/>
+    <text x="272" y="501" font-size="17" text-anchor="middle" fill="#17222e">2</text>
+    <line x1="632" y1="469" x2="632" y2="477" stroke="#17222e" stroke-width="1.8"/>
+    <text x="632" y="501" font-size="17" text-anchor="middle" fill="#17222e">7</text>
+    <line x1="848" y1="469" x2="848" y2="477" stroke="#17222e" stroke-width="1.8"/>
+    <text x="848" y="501" font-size="17" text-anchor="middle" fill="#17222e">10</text>
+    <text x="881" y="524" font-size="16.5" font-weight="700" text-anchor="end" fill="#17222e">Time t [s]</text>
+    <line x1="128" y1="354.9" x2="863" y2="354.9" stroke="#4b5967" stroke-width="2" stroke-dasharray="2 6"/>
+    <text x="857" y="342.9" font-size="17" font-weight="700" text-anchor="end" fill="#4b5967">Continuous thermal limit</text>
+    <path d="M128 273.4 H272 V403.8 H632 V436.4 H848" fill="none" stroke="#214f77" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 208.2 H272 V403.8 H632 V436.4 H848" fill="none" stroke="#804b3b" stroke-width="2.4" stroke-dasharray="10 6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="62" y1="562" x2="115" y2="562" stroke="#804b3b" stroke-width="2.4" stroke-dasharray="10 6"/>
+    <text x="126" y="568" font-size="17" text-anchor="start" fill="#17222e">Commanded torque</text>
+    <line x1="313" y1="562" x2="366" y2="562" stroke="#214f77" stroke-width="3.9"/>
+    <text x="378" y="568" font-size="17" text-anchor="start" fill="#17222e">Actual torque</text>
+    <text x="898" y="568" font-size="17" font-weight="700" text-anchor="end" fill="#17222e">RMS value: 0.308 N·m</text>
+  </g>
+</svg>

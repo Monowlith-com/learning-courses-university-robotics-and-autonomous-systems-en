@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title description" lang="en">
+<title id="title">Modular tool mount</title>
+<desc id="description">A shared robot module flange can take either a jaw gripper or a suction gripper.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="46" y="58" fill="#1b2836" font-size="34" text-anchor="start" font-weight="600">Modular tool mount</text>
+<text x="46" y="94" fill="#1b2836" font-size="20" text-anchor="start" font-weight="400">Separate interfaces for load transfer, supply and signals</text>
+<line x1="46.000" y1="119.000" x2="914.000" y2="119.000" stroke="#afbbc3" stroke-width="1" stroke-linecap="round"/>
+<rect x="94.000" y="153.000" width="772" height="58" fill="#ecf1f4" stroke="#1b2836" stroke-width="2"/>
+<text x="480" y="190" fill="#1b2836" font-size="25" text-anchor="middle" font-weight="600">Robot module</text>
+<text x="222" y="246" fill="#1b2836" font-size="20" text-anchor="middle" font-weight="600">Force and moment</text>
+<line x1="222.000" y1="261.000" x2="222.000" y2="311.000" stroke="#1b2836" stroke-width="3" stroke-linecap="round"/><line x1="222.000" y1="311.000" x2="215.728" y2="300.770" stroke="#1b2836" stroke-width="3" stroke-linecap="round"/><line x1="222.000" y1="311.000" x2="228.272" y2="300.770" stroke="#1b2836" stroke-width="3" stroke-linecap="round"/><line x1="222.000" y1="261.000" x2="228.272" y2="271.230" stroke="#1b2836" stroke-width="3" stroke-linecap="round"/><line x1="222.000" y1="261.000" x2="215.728" y2="271.230" stroke="#1b2836" stroke-width="3" stroke-linecap="round"/>
+<text x="480" y="246" fill="#195077" font-size="20" text-anchor="middle" font-weight="600">Power or pressure</text>
+<line x1="480.000" y1="261.000" x2="480.000" y2="311.000" stroke="#195077" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6"/><line x1="480.000" y1="311.000" x2="473.728" y2="300.770" stroke="#195077" stroke-width="3" stroke-linecap="round"/><line x1="480.000" y1="311.000" x2="486.272" y2="300.770" stroke="#195077" stroke-width="3" stroke-linecap="round"/>
+<text x="738" y="246" fill="#9b3627" font-size="20" text-anchor="middle" font-weight="600">Identity and state</text>
+<line x1="738.000" y1="261.000" x2="738.000" y2="311.000" stroke="#9b3627" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 6"/><line x1="738.000" y1="311.000" x2="731.728" y2="300.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="738.000" y1="311.000" x2="744.272" y2="300.770" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="738.000" y1="261.000" x2="744.272" y2="271.230" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/><line x1="738.000" y1="261.000" x2="731.728" y2="271.230" stroke="#9b3627" stroke-width="3" stroke-linecap="round"/>
+<rect x="94.000" y="314.000" width="772" height="58" fill="#ecf1f4" stroke="#1b2836" stroke-width="2"/>
+<text x="480" y="351" fill="#1b2836" font-size="24" text-anchor="middle" font-weight="600">Tool-side connection</text>
+<line x1="480.000" y1="372.000" x2="480.000" y2="401.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<line x1="267.000" y1="401.000" x2="693.000" y2="401.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<line x1="267.000" y1="401.000" x2="267.000" y2="428.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<line x1="693.000" y1="401.000" x2="693.000" y2="428.000" stroke="#617180" stroke-width="2" stroke-linecap="round"/>
+<text x="480" y="425" fill="#617180" font-size="19" text-anchor="middle" font-weight="400">or</text>
+<rect x="94.000" y="433.000" width="346" height="124" fill="#fff" stroke="#1b2836" stroke-width="2"/>
+<rect x="520.000" y="433.000" width="346" height="124" fill="#fff" stroke="#1b2836" stroke-width="2"/>
+<text x="267" y="533" fill="#1b2836" font-size="23" text-anchor="middle" font-weight="600">Jaw gripper</text>
+<text x="693" y="533" fill="#1b2836" font-size="23" text-anchor="middle" font-weight="600">Suction gripper</text>
+<line x1="224.000" y1="462.000" x2="310.000" y2="462.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<line x1="229.000" y1="462.000" x2="229.000" y2="496.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<line x1="305.000" y1="462.000" x2="305.000" y2="496.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<line x1="229.000" y1="496.000" x2="245.000" y2="496.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<line x1="305.000" y1="496.000" x2="289.000" y2="496.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<rect x="248.000" y="481.000" width="38" height="22" fill="#f2d6cf" stroke="#9b3627" stroke-width="2"/>
+<line x1="693.000" y1="454.000" x2="693.000" y2="477.000" stroke="#195077" stroke-width="5" stroke-linecap="round"/>
+<path d="M663 489 Q675 475 693 475 Q711 475 723 489 Z" fill="#ecf1f4" stroke="#195077" stroke-width="3"/>
+<rect x="666.000" y="492.000" width="54" height="13" fill="#f2d6cf" stroke="#9b3627" stroke-width="2"/>
+</g>
+</svg>

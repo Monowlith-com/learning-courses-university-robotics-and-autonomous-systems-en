@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title description" lang="en">
+  <title id="title">Torque and speed across a gearbox</title>
+  <desc id="description">On the torque–speed plot, the motor point is at 240 radians per second and 0.25 newton metres. The output point is at 20 radians per second and 2.4 newton metres. The two shaft powers are 60 and 48 watts.</desc>
+  <defs>
+  <marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6">
+    <path d="M1 1 L10 6 L1 11 Z" fill="#214f77"/>
+  </marker>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8">
+    <rect width="8" height="8" fill="#fff"/>
+    <path d="M-2 2 L2 -2 M0 8 L8 0 M6 10 L10 6" fill="none" stroke="#a5b0ba" stroke-width="1.05"/>
+  </pattern>
+</defs>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <rect x="0" y="0" width="960" height="600" fill="#fff" stroke="none" stroke-width="1.7"/>
+    <text x="59" y="58" font-size="33" font-weight="700" text-anchor="start" fill="#17222e">Torque and speed across a gearbox</text>
+    <text x="59" y="89" font-size="18" text-anchor="start" fill="#4b5967">Same operating point at two shafts · Reduction ratio 12 · Efficiency 0.80</text>
+    <line x1="59" y1="108" x2="900" y2="108" stroke="#d3d9df" stroke-width="1.6"/>
+    <text x="73" y="145" font-size="17" font-weight="700" text-anchor="start" fill="#17222e">Torque τ [N·m]</text>
+    <line x1="122" y1="483" x2="878" y2="483" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="489" font-size="16" text-anchor="end" fill="#4b5967">0</text>
+    <line x1="122" y1="420.0" x2="878" y2="420.0" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="426.0" font-size="16" text-anchor="end" fill="#4b5967">0.5</text>
+    <line x1="122" y1="357" x2="878" y2="357" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="363" font-size="16" text-anchor="end" fill="#4b5967">1</text>
+    <line x1="122" y1="294.0" x2="878" y2="294.0" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="300.0" font-size="16" text-anchor="end" fill="#4b5967">1.5</text>
+    <line x1="122" y1="231" x2="878" y2="231" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="237" font-size="16" text-anchor="end" fill="#4b5967">2</text>
+    <line x1="122" y1="168.0" x2="878" y2="168.0" stroke="#d3d9df" stroke-width="1.4"/>
+    <text x="106" y="174.0" font-size="16" text-anchor="end" fill="#4b5967">2.5</text>
+    <line x1="122.0" y1="483" x2="122.0" y2="491" stroke="#17222e" stroke-width="1.8"/>
+    <text x="122.0" y="515" font-size="16" text-anchor="middle" fill="#17222e">0</text>
+    <line x1="296.0" y1="483" x2="296.0" y2="491" stroke="#17222e" stroke-width="1.8"/>
+    <text x="296.0" y="515" font-size="16" text-anchor="middle" fill="#17222e">60</text>
+    <line x1="470.0" y1="483" x2="470.0" y2="491" stroke="#17222e" stroke-width="1.8"/>
+    <text x="470.0" y="515" font-size="16" text-anchor="middle" fill="#17222e">120</text>
+    <line x1="644.0" y1="483" x2="644.0" y2="491" stroke="#17222e" stroke-width="1.8"/>
+    <text x="644.0" y="515" font-size="16" text-anchor="middle" fill="#17222e">180</text>
+    <line x1="818.0" y1="483" x2="818.0" y2="491" stroke="#17222e" stroke-width="1.8"/>
+    <text x="818.0" y="515" font-size="16" text-anchor="middle" fill="#17222e">240</text>
+    <path d="M122 154 V483 H885" fill="none" stroke="#17222e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="885" y="538" font-size="17" font-weight="700" text-anchor="end" fill="#17222e">Angular speed ω [rad/s]</text>
+    <path d="M122 180.6 H180 V483" fill="none" stroke="#758390" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M122 451.5 H818 V483" fill="none" stroke="#758390" stroke-width="1.8" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="174.0" y="174.60000000000002" width="12" height="12" fill="white" stroke="#214f77" stroke-width="2.6"/>
+    <circle cx="818.0" cy="451.5" r="6.5" fill="white" stroke="#804b3b" stroke-width="2.6"/>
+    <text x="200" y="190" font-size="21" font-weight="700" text-anchor="start" fill="#214f77">Output</text>
+    <text x="200" y="217" font-size="17" text-anchor="start" fill="#214f77">20 rad/s · 2.4 N·m · 48 W</text>
+    <text x="793" y="382" font-size="21" font-weight="700" text-anchor="end" fill="#804b3b">Motor shaft</text>
+    <text x="793" y="405" font-size="17" text-anchor="end" fill="#804b3b">240 rad/s · 0.25 N·m · 60 W</text>
+    <line x1="59" y1="551" x2="900" y2="551" stroke="#d3d9df" stroke-width="1.8"/>
+    <text x="60" y="575" font-size="17.5" font-weight="700" text-anchor="start" fill="#17222e">Power balance: 60 W input = 48 W output + 12 W loss.</text>
+  </g>
+</svg>

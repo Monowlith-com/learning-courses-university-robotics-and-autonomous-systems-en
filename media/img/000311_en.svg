@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Velocity at two reference points</title>
+<desc id="desc">Linear velocities and the rotational contribution on a rigid platform.</desc>
+<defs>
+<marker id="ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#182332"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#183d75"/></marker>
+<marker id="teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#116050"/></marker>
+<marker id="muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#46566b"/></marker>
+</defs>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="57" font-size="32" font-weight="700" fill="#182332" text-anchor="start">Velocity at two reference points</text>
+<path d="M44 82 H916" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<circle cx="73" cy="131" r="12" fill="#fff" stroke="#182332" stroke-width="2"/>
+<circle cx="73" cy="131" r="4" fill="#182332"/>
+<text x="98" y="139" font-size="25" font-weight="700" fill="#182332" text-anchor="start">Rotation out of the plane: ω_z = +1.5 rad/s</text>
+<path d="M136 420 H855" fill="none" stroke="#d4dde8" stroke-width="1.5"/>
+<path d="M126 467 H199" fill="none" stroke="#182332" stroke-width="2.5" marker-end="url(#ink)"/>
+<path d="M126 467 V393" fill="none" stroke="#182332" stroke-width="2.5" marker-end="url(#ink)"/>
+<text x="205" y="474" font-size="20" font-weight="400" fill="#182332" text-anchor="start">x</text>
+<text x="117" y="384" font-size="20" font-weight="400" fill="#182332" text-anchor="start">y</text>
+<path d="M278 420 H610" fill="none" stroke="#182332" stroke-width="3" stroke-dasharray="11 8"/>
+<path d="M278 420 H353" fill="none" stroke="#183d75" stroke-width="5" marker-end="url(#blue)"/>
+<path d="M610 420 H685" fill="none" stroke="#183d75" stroke-width="5" marker-end="url(#blue)"/>
+<path d="M685 420 V195" fill="none" stroke="#116050" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#teal)"/>
+<path d="M610 420 L685 195" fill="none" stroke="#182332" stroke-width="5" marker-end="url(#ink)"/>
+<circle cx="278" cy="420" r="6" fill="#182332"/>
+<circle cx="610" cy="420" r="6" fill="#182332"/>
+<text x="251" y="453" font-size="23" font-weight="700" fill="#182332" text-anchor="start">A</text>
+<text x="579" y="453" font-size="23" font-weight="700" fill="#182332" text-anchor="start">B</text>
+<text x="270" y="393" font-size="23" font-weight="700" fill="#183d75" text-anchor="start">v_A = (1, 0) m/s</text>
+<text x="652" y="180" font-size="23" font-weight="700" fill="#182332" text-anchor="start">v_B = (1, 3) m/s</text>
+<text x="703" y="262" font-size="21" font-weight="700" fill="#116050" text-anchor="start">Rotational term</text>
+<text x="703" y="297" font-size="21" font-weight="400" fill="#116050" text-anchor="start">(0, 3) m/s</text>
+<text x="703" y="406" font-size="20" font-weight="700" fill="#183d75" text-anchor="start">Translation</text>
+<text x="703" y="440" font-size="20" font-weight="400" fill="#183d75" text-anchor="start">(1, 0) m/s</text>
+<path d="M278 488 H610" fill="none" stroke="#46566b" stroke-width="2"/>
+<path d="M278 480 V496 M610 480 V496" fill="none" stroke="#46566b" stroke-width="2"/>
+<text x="444" y="516" font-size="21" font-weight="700" fill="#46566b" text-anchor="middle">2 m</text>
+<path d="M44 536 H916" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<text x="44" y="569" font-size="21" font-weight="400" fill="#46566b" text-anchor="start">The linear xy components are shown. The z component is zero.</text>
+</g>
+</svg>

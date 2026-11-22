@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Offset coordinate axes</title>
+<desc id="desc">Two planar frames and one point with coordinates transformed between the frames.</desc>
+<defs>
+<marker id="ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#182332"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#183d75"/></marker>
+<marker id="teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#116050"/></marker>
+<marker id="muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="3.8" markerHeight="3.8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#46566b"/></marker>
+</defs>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="44" y="57" font-size="32" font-weight="700" fill="#182332" text-anchor="start">Offset coordinate axes</text>
+<path d="M44 82 H916" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<path d="M160 140 V478" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M285 140 V478" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M410 140 V478" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M535 140 V478" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M148 465 H570" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M148 340 H570" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M148 215 H570" fill="none" stroke="#d4dde8" stroke-width="1"/>
+<path d="M160 465 H575" fill="none" stroke="#182332" stroke-width="3" marker-end="url(#ink)"/>
+<path d="M160 465 V134" fill="none" stroke="#182332" stroke-width="3" marker-end="url(#ink)"/>
+<path d="M410 340 V170" fill="none" stroke="#183d75" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M410 340 H232" fill="none" stroke="#183d75" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M410 340 V215 H160" fill="none" stroke="#116050" stroke-width="4" stroke-dasharray="9 8" marker-end="url(#teal)"/>
+<circle cx="160" cy="465" r="5" fill="#182332"/>
+<circle cx="410" cy="340" r="7" fill="#183d75"/>
+<circle cx="160" cy="215" r="7" fill="#116050"/>
+<text x="174" y="497" font-size="21" font-weight="600" fill="#182332" text-anchor="start">A  (0, 0)</text>
+<text x="421" y="374" font-size="21" font-weight="600" fill="#183d75" text-anchor="start">B  (2, 1)</text>
+<text x="177" y="197" font-size="21" font-weight="600" fill="#116050" text-anchor="start">P  (0, 2)</text>
+<text x="545" y="504" font-size="21" font-weight="400" fill="#182332" text-anchor="start">x_A</text>
+<text x="105" y="145" font-size="21" font-weight="400" fill="#182332" text-anchor="start">y_A</text>
+<text x="424" y="183" font-size="21" font-weight="600" fill="#183d75" text-anchor="start">x_B</text>
+<text x="235" y="370" font-size="21" font-weight="600" fill="#183d75" text-anchor="start">y_B</text>
+<text x="422" y="269" font-size="21" font-weight="600" fill="#116050" text-anchor="start">1 m</text>
+<text x="285" y="203" font-size="21" font-weight="600" fill="#116050" text-anchor="start">2 m</text>
+<rect x="611" y="145" width="305" height="340" rx="9" fill="#fff" stroke="#b8c2ce" stroke-width="2"/>
+<text x="638" y="183" font-size="24" font-weight="700" fill="#182332" text-anchor="start">The same point</text>
+<path d="M638 199 H890" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<text x="638" y="242" font-size="20" font-weight="600" fill="#183d75" text-anchor="start">Base coordinates</text>
+<text x="638" y="279" font-size="24" font-weight="400" fill="#182332" text-anchor="start">p_B = (1, 2) m</text>
+<text x="638" y="334" font-size="20" font-weight="600" fill="#116050" text-anchor="start">World coordinates</text>
+<text x="638" y="371" font-size="24" font-weight="400" fill="#182332" text-anchor="start">p_A = (0, 2) m</text>
+<text x="638" y="429" font-size="21" font-weight="400" fill="#46566b" text-anchor="start">Base rotation: +90°</text>
+<path d="M44 535 H916" fill="none" stroke="#b8c2ce" stroke-width="1.5"/>
+<text x="44" y="568" font-size="21" font-weight="400" fill="#46566b" text-anchor="start">Dashed path: one unit along x_B, two along y_B.</text>
+</g>
+</svg>

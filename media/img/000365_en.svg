@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="graphic-title graphic-description" lang="en">
+<title id="graphic-title">Symbolic planning and action preconditions</title>
+<desc id="graphic-description">Sequence of four modelled steps: State predicates; Preconditions; Effects; Monitor execution.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#28618a"/></marker></defs>
+<rect width="960" height="600" fill="#ffffff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="56" y="63" font-size="27" font-weight="700" fill="#1a2834">Symbolic planning and action preconditions</text>
+<text x="56" y="100" font-size="18" fill="#53616c">States, actions and decisions</text>
+<line x1="56" y1="118" x2="904" y2="118" stroke="#d6dbe0" stroke-width="2"/>
+<rect x="56" y="166" width="396" height="124" rx="10" fill="#f7fafc" stroke="#273d51" stroke-width="2"/>
+<circle cx="78" cy="190" r="9" fill="#28618a"/>
+<text x="254" y="226.0" font-size="22" font-weight="600" text-anchor="middle" fill="#1a2834">State predicates</text>
+<rect x="508" y="166" width="396" height="124" rx="10" fill="#f7fafc" stroke="#273d51" stroke-width="2"/>
+<circle cx="530" cy="190" r="9" fill="#28618a"/>
+<text x="706" y="226.0" font-size="22" font-weight="600" text-anchor="middle" fill="#1a2834">Preconditions</text>
+<rect x="508" y="340" width="396" height="124" rx="10" fill="#f7fafc" stroke="#273d51" stroke-width="2"/>
+<circle cx="530" cy="364" r="9" fill="#28618a"/>
+<text x="706" y="400.0" font-size="22" font-weight="600" text-anchor="middle" fill="#1a2834">Effects</text>
+<rect x="56" y="340" width="396" height="124" rx="10" fill="#f7fafc" stroke="#273d51" stroke-width="2"/>
+<circle cx="78" cy="364" r="9" fill="#28618a"/>
+<text x="254" y="400.0" font-size="22" font-weight="600" text-anchor="middle" fill="#1a2834">Monitor execution</text>
+<line x1="453" y1="228" x2="506" y2="228" stroke="#28618a" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="706" y1="290" x2="706" y2="338" stroke="#28618a" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="508" y1="401" x2="455" y2="401" stroke="#28618a" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="56" y1="503" x2="904" y2="503" stroke="#d6dbe0" stroke-width="2"/>
+<text x="56" y="546" font-size="18" font-weight="600" fill="#1a2834">Technical teaching model – verify assumptions and validity limits.</text>
+</g></svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Equal marginal spread, different covariance</title>
+<desc id="desc">Two samples have the same marginal values and opposite covariance.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="56" y="61" font-size="32" fill="#182939" text-anchor="start" font-weight="700">Equal marginal spread, different covariance</text>
+<line x1="56" y1="90" x2="904" y2="90" stroke="#bdc9d2" stroke-width="1"/>
+<text x="277" y="136" font-size="22" fill="#182939" text-anchor="middle" font-weight="700">Positive covariance</text>
+<line x1="161" y1="184" x2="161" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="134" y1="443" x2="420" y2="443" stroke="#dde4e8" stroke-width="1"/>
+<text x="161" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">-2</text>
+<text x="126" y="448" font-size="16" fill="#455666" text-anchor="end" font-weight="400">-2</text>
+<line x1="219" y1="184" x2="219" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="134" y1="385" x2="420" y2="385" stroke="#dde4e8" stroke-width="1"/>
+<text x="219" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">-1</text>
+<text x="126" y="390" font-size="16" fill="#455666" text-anchor="end" font-weight="400">-1</text>
+<line x1="335" y1="184" x2="335" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="134" y1="269" x2="420" y2="269" stroke="#dde4e8" stroke-width="1"/>
+<text x="335" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">1</text>
+<text x="126" y="274" font-size="16" fill="#455666" text-anchor="end" font-weight="400">1</text>
+<line x1="393" y1="184" x2="393" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="134" y1="211" x2="420" y2="211" stroke="#dde4e8" stroke-width="1"/>
+<text x="393" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">2</text>
+<text x="126" y="216" font-size="16" fill="#455666" text-anchor="end" font-weight="400">2</text>
+<line x1="134" y1="327" x2="420" y2="327" stroke="#64788a" stroke-width="1.6"/>
+<line x1="277" y1="466" x2="277" y2="184" stroke="#64788a" stroke-width="1.6"/>
+<text x="277" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">0</text>
+<text x="126" y="332" font-size="16" fill="#455666" text-anchor="end" font-weight="400">0</text>
+<text x="277" y="528" font-size="20" fill="#182939" text-anchor="middle" font-weight="400">Residual X [mm]</text>
+<text x="94" y="327" font-size="20" fill="#182939" text-anchor="middle" font-weight="400" transform="rotate(-90 94 327)">Residual Y [mm]</text>
+<circle cx="161" cy="385" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="219" cy="443" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="335" cy="211" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="393" cy="269" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<text x="693" y="136" font-size="22" fill="#182939" text-anchor="middle" font-weight="700">Negative covariance</text>
+<line x1="577" y1="184" x2="577" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="550" y1="443" x2="836" y2="443" stroke="#dde4e8" stroke-width="1"/>
+<text x="577" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">-2</text>
+<text x="542" y="448" font-size="16" fill="#455666" text-anchor="end" font-weight="400">-2</text>
+<line x1="635" y1="184" x2="635" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="550" y1="385" x2="836" y2="385" stroke="#dde4e8" stroke-width="1"/>
+<text x="635" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">-1</text>
+<text x="542" y="390" font-size="16" fill="#455666" text-anchor="end" font-weight="400">-1</text>
+<line x1="751" y1="184" x2="751" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="550" y1="269" x2="836" y2="269" stroke="#dde4e8" stroke-width="1"/>
+<text x="751" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">1</text>
+<text x="542" y="274" font-size="16" fill="#455666" text-anchor="end" font-weight="400">1</text>
+<line x1="809" y1="184" x2="809" y2="466" stroke="#dde4e8" stroke-width="1"/>
+<line x1="550" y1="211" x2="836" y2="211" stroke="#dde4e8" stroke-width="1"/>
+<text x="809" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">2</text>
+<text x="542" y="216" font-size="16" fill="#455666" text-anchor="end" font-weight="400">2</text>
+<line x1="550" y1="327" x2="836" y2="327" stroke="#64788a" stroke-width="1.6"/>
+<line x1="693" y1="466" x2="693" y2="184" stroke="#64788a" stroke-width="1.6"/>
+<text x="693" y="490" font-size="16" fill="#455666" text-anchor="middle" font-weight="400">0</text>
+<text x="542" y="332" font-size="16" fill="#455666" text-anchor="end" font-weight="400">0</text>
+<text x="693" y="528" font-size="20" fill="#182939" text-anchor="middle" font-weight="400">Residual X [mm]</text>
+<text x="510" y="327" font-size="20" fill="#182939" text-anchor="middle" font-weight="400" transform="rotate(-90 510 327)">Residual Y [mm]</text>
+<circle cx="577" cy="269" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="635" cy="211" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="751" cy="443" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+<circle cx="809" cy="385" r="8" fill="#194e72" stroke="#fff" stroke-width="1.5"/>
+</g>
+</svg>
