@@ -2,9 +2,9 @@
 document_id: university_robotics_and_autonomous_systems_en:sources
 series_id: university_robotics_and_autonomous_systems_en:_index
 series_part: 135
-document_version: 1.0.62
+document_version: 1.0.63
 created: '2026-11-22'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources
 author: Stephan Kühn
 document_type: Supporting material
@@ -26,7 +26,7 @@ license: CC BY-NC-SA 4.0 International
 
 # Sources {#sources}
 
-Technical sources used in the lessons of this course.
+Technical sources used in the lessons and introduction of this course.
 
 ## Sources and uses {#S1}
 
@@ -100,7 +100,7 @@ Technical sources used in the lessons of this course.
 - [Modern Robotics – Force Closure](https://modernrobotics.northwestern.edu/nu-gm-book-resource/12-2-3-force-closure/) · [M17-L1](30-M17-L01.md#S7), [M17-L3](30-M17-L03.md#S7), [M17-L4](30-M17-L04.md#S7) · Last accessed: 2026-11-22
 - [BehaviorTree.CPP – Introduction to Behaviour Trees](https://behaviortree.dev/docs/learn-the-basics/BT_basics/) · [M18-L1](30-M18-L01.md#S7), [M18-L2](30-M18-L02.md#S7) · Last accessed: 2026-11-22
 - [Bartneck et al. – Human–Robot Interaction](https://www.human-robot-interaction.org/) · [M19-L1](30-M19-L01.md#S7), [M19-L2](30-M19-L02.md#S7), [M19-L3](30-M19-L03.md#S7), [M19-L4](30-M19-L04.md#S7) · Last accessed: 2026-11-22
-- [NIST – Mobile Robotics Systems Research and Standard Test Methods](https://www.nist.gov/el/intelligent-systems-division-73500/mobile-robotics-systems-research-and-standard-test-methods) · [M16-L4](30-M16-L04.md#S7), [M20-L1](30-M20-L01.md#S7), [M20-L2](30-M20-L02.md#S7), [M20-L3](30-M20-L03.md#S7), [M20-L4](30-M20-L04.md#S7), [M21-L1](30-M21-L01.md#S7), [M21-L3](30-M21-L03.md#S7), [M24-L5](30-M24-L05.md#S7), [M26-L1](30-M26-L01.md#S7), [M26-L2](30-M26-L02.md#S7), [M26-L3](30-M26-L03.md#S7) · Last accessed: 2026-11-22
+- [NIST – Mobile Robotics Systems Research and Standard Test Methods](https://www.nist.gov/el/intelligent-systems-division-73500/mobile-robotics-systems-research-and-standard-test-methods) · [M16-L4](30-M16-L04.md#S7), [M20-L1](30-M20-L01.md#S7), [M20-L2](30-M20-L02.md#S7), [M20-L3](30-M20-L03.md#S7), [M20-L4](30-M20-L04.md#S7), [M21-L1](30-M21-L01.md#S7), [M21-L3](30-M21-L03.md#S7), [M24-L5](30-M24-L05.md#S7), [M26-L1](30-M26-L01.md#S7), [M26-L2](30-M26-L02.md#S7), [M26-L3](30-M26-L03.md#S7) · Last accessed: 2026-11-22 · [Introduction](10-Introduction.md)
 - [MIT – Underactuated Robotics](https://underactuated.mit.edu/) · Elective context: original teaching calculations and diagrams are not university-supplied materials. · Last accessed: 2026-11-22 · [M22-L1](30-M22-L01.md#S7), [M22-L2](30-M22-L02.md#S7), [M22-L3](30-M22-L03.md#S7), [M22-L4](30-M22-L04.md#S7) · [M27-L1](30-M27-L01.md#S7), [M27-L2](30-M27-L02.md#S7), [M27-L3](30-M27-L03.md#S7), [M27-L4](30-M27-L04.md#S7) · [Introduction](10-Introduction.md)
 - [GTSAM – Factor Graphs and Inference](https://gtsam.org/tutorials/intro.html) · [M23-L1](30-M23-L01.md#S7), [M23-L2](30-M23-L02.md#S7), [M23-L3](30-M23-L03.md#S7), [M23-L4](30-M23-L04.md#S7) · Last accessed: 2026-11-22
 - [TUM Computer Vision Group – RGB-D SLAM Dataset](https://webshare.cvg.cit.tum.de/g/rgbd/dataset/) · Dataset sequences with reference trajectories and loop-closure examples · Last accessed: 2026-11-22 · [M23-L4](30-M23-L04.md#S7)
@@ -152,3 +152,7 @@ Technical sources used in the lessons of this course.
 - [ESA – Rosalind Franklin rover](https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/mars/exomars/rosalind-franklin-rover) · Context for this elective; original teaching calculations and diagrams are not university-supplied materials. · Last accessed: 2026-11-22 · [M32-L1](30-M32-L01.md#S7), [M32-L2](30-M32-L02.md#S7), [M32-L3](30-M32-L03.md#S7), [M32-L4](30-M32-L04.md#S7)
 - [OpenStax – University Physics 14.4: Archimedes’ Principle and Buoyancy](https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy) · Source for the model; example values independently calculated.; Content checked: 2026-11-22 · Last accessed: 2026-11-22 · [M32-L2](30-M32-L02.md#S7)
 - [NASA – Space Communications: 7 Things You Need to Know](https://www.nasa.gov/missions/tech-demonstration/space-communications-7-things-you-need-to-know/) · Source for the model; example values independently calculated.; Content checked: 2026-11-22 · Last accessed: 2026-11-22 · [M32-L3](30-M32-L03.md#S7)
+
+## References for the introduction {#S2}
+
+- [IFR – Robot History](https://ifr.org/robot-history) · 1961 and 1972 entries: industrial automation and mobile research robotics · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
